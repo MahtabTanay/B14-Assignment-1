@@ -1,0 +1,275 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+
+
+
+
+nav{
+    Background-color: white;
+    color: black;
+    Display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin:  auto;
+    padding: 5px;
+
+
+}
+ul{
+    color: black;
+    display: flex;
+    justify-content: space-between;
+    list-style-type: none;
+    gap: 30px;
+    align-items: center;
+}
+.common-btn{
+    background-color: #0234fc;
+    color: white;
+    font-weight: bold;
+    font-size: 10px;
+    border: none;
+    padding: 14px 32px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.hero{
+    display: flex;
+    justify-content: center;
+    position: relative;
+    width: 100%;
+    height: 500px;
+    img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    padding: 0 100px;
+}
+    
+}
+
+    
+    
+.hero-content{
+    font-weight: bold;
+    color: white;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    
+
+   
+}
+
+.Hero-btn{
+    margin-top: 200px;
+    background: #0234fc;
+    color:white;
+    border: none;
+    padding: 14px 32px;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+
+.speakers {
+    text-align: center;
+  
+    margin: 0 auto;
+    padding: 60px 20px;
+}
+.speakers h2{
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 36px;
+    font-weight: 1000;
+    color: black;
+    margin-Bottom: 40px;
+}
+.speaker-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+.speaker-card-content {
+    background-color: #f5f5f5;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: left;
+}
+.tag {
+    color: #2563eb;
+   
+    font-size: 15px;
+   
+}
+.name {
+    color: #0D1B2A;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+.role {
+    font-size: 14px;
+    color: #575757;
+    margin-top: 10px;
+}
+
+
+
+
+
+.white-btn{
+    background-color: white;
+    color: #0234fc;
+    border: 2px solid #0234fc;
+    font-weight: bold;
+    font-size: 10px;
+    padding: 14px 32px;
+    cursor: pointer;
+    margin-top: 50px
+}
+.blue-btn{
+    background-color: #0234fc;
+    color: white;
+    border: 2px solid #0234fc;
+    font-weight: bold;
+    font-size: 10px;
+    padding: 14px 32px;
+    cursor: pointer;
+    margin-top: 50px
+}
+.P-info{
+
+    flex-direction: column;
+    text-align: left;
+    margin-top: 70px;
+    font-size: 14px;
+    color: #575757;
+}
+.P-info-different{
+    flex-direction: column;
+    text-align: left;
+    margin-top: 70px;
+    font-size: 14px;
+    color: white;
+}
+
+.price-card{
+   flex: 1;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 24px;
+    background: #fafafa;
+    display: flex;
+    flex-direction: column;
+    margin-top: 50px;
+
+}
+.price-card-different{
+    flex: 1;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 24px;
+    background: #0D1B2A;
+    display: flex;
+    flex-direction: column;
+    margin-top: 50px;
+
+
+}
+.price-grid{
+     display: flex;
+     justify-content: space-between;
+    gap: 8px;
+    text-align: left;
+    align-items: stretch
+    
+
+}
+#same {
+     text-align: center;
+     font-size: 36px;
+     color: black;
+}
+#price-colour { 
+    color: white;
+    font-weight: bold;
+}
+#price-colour-blue { 
+    color: #93C5FD;
+    font-weight: bold;
+}
+
+.job{
+    text-align: center;
+    background-color: #0f1729;
+    margin-top: 10px;
+    margin-bottom: 5px ;
+    padding: 40px;
+    color: white;
+
+}
+#job-btn{
+    margin-top: 200px;
+    background: #0234fc;
+    color:white;
+    padding: 14px 32px;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+
+.footer{
+     background-color: #131829;
+     color: white;
+     text-align: center;
+    padding: 10px;
+    border-radius: 10px;
+    margin: auto;
+}                                               
+
+.footer-up {
+   display: flex;
+justify-content: space-between;
+align-items: center;
+   
+
+}
+.footer-down{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+
+
+
+
+   
+    
+   
+  
+    
+   
+    
